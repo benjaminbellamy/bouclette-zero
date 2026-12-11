@@ -1,0 +1,11 @@
+# Build settings. Copy to "config" (ignored by git) to override them.
+#
+# User, password, hostname, WiFi, locale and SSH are NOT set here: they are
+# chosen in Raspberry Pi Imager when the image is written to the SD card.
+
+IMG_NAME="bouclette-zero"
+RELEASE="trixie"
+DEPLOY_COMPRESSION="xz"
+
+# Minimal Raspberry Pi OS + the player stage
+STAGE_LIST="stage0 stage1 stage2 stage-bouclette-zero"

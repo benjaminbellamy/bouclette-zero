@@ -1,0 +1,13 @@
+# Local build settings
+config
+
+# pi-gen clone and build output
+pi-gen/
+*.img
+*.img.xz
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
